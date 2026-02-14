@@ -13,6 +13,13 @@ This is version 14 of the Arduino Pro Mini design - a compact ATmega328P-based m
 - Low power consumption
 - Breadboard compatible
 
+## Preview
+
+### 3D PCB View
+![3D PCB](Arduino-Pro-Mini-3d.png)
+
+### Schematic
+![Schematic](Arduino-Pro-Mini-schematic.png)
 ## Design Files
 
 - `Arduino-Pro-Mini.brd` - Eagle PCB board layout (v14)
